@@ -4,6 +4,7 @@ Static one-page site, served by GitHub Pages.
 
 ## Files
 - `index.html`: the whole site (styles and script inline).
+- `rich.jpg`: the photo at the top of the page.
 - `.nojekyll`: serve files as-is.
 
 ## Deploy (for the agent doing the push)

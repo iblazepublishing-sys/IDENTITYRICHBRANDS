@@ -39,7 +39,8 @@ nav a.l:hover{color:var(--ink)}
 .tag{color:var(--sand);font-weight:600;margin-bottom:14px;font-size:clamp(12.5px,3.4vw,16px);white-space:nowrap}
 .lead{font-size:19px;color:var(--mut)}
 .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
-.art{border-radius:24px;overflow:hidden;background:#0a2230;aspect-ratio:5/4.4}
+.art{border-radius:24px;overflow:hidden;background:#0a2230;aspect-ratio:1}
+.art img{width:100%;height:100%;object-fit:cover}
 .figs{background:var(--sand);color:#10222a}
 .figs .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
 @media(max-width:760px){.figs .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -129,36 +130,8 @@ footer p{max-width:none}
     </div>
     <p class="small" style="margin-top:14px">Four quick questions, then straight to my WhatsApp.</p>
   </div>
-  <div class="art" aria-hidden="true">
-    <svg viewBox="0 0 500 440" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
-      <defs>
-        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b2a3a"/><stop offset="1" stop-color="#ff7a55"/></linearGradient>
-        <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2d5566"/><stop offset="1" stop-color="#10303e"/></linearGradient>
-        <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#173a4a"/><stop offset="1" stop-color="#e86a4a"/></linearGradient>
-      </defs>
-      <rect width="500" height="440" fill="url(#sky)"/>
-      <circle cx="390" cy="300" r="46" fill="#ffb08f" opacity=".55"/>
-      <g fill="#36606e" opacity=".7">
-        <rect x="0" y="300" width="40" height="140"/><rect x="44" y="270" width="34" height="170"/><rect x="300" y="285" width="44" height="155"/><rect x="350" y="250" width="30" height="190"/><rect x="430" y="275" width="70" height="165"/>
-      </g>
-      <g fill="#183c4a">
-        <rect x="84" y="320" width="50" height="120"/><rect x="380" y="310" width="48" height="130"/><rect x="250" y="300" width="40" height="140"/>
-        <path d="M196 440 V250 L204 236 V170 L210 150 V90 L214 60 V20 L216 6 L218 20 V60 L222 90 V150 L228 170 V236 L236 250 V440Z" fill="url(#glass)"/>
-        <path d="M218 20 V440 H236 V250 L228 236 V170 L222 150 V90Z" fill="#0d2a36" opacity=".6"/>
-      </g>
-      <rect x="0" y="420" width="500" height="20" fill="#071b24"/>
-      <g transform="translate(300 96) rotate(6)">
-        <rect x="0" y="0" width="150" height="270" rx="22" fill="#0a1a22"/>
-        <rect x="8" y="10" width="134" height="250" rx="16" fill="url(#scr)"/>
-        <circle cx="75" cy="120" r="34" fill="#f3d9c2"/>
-        <path d="M30 240 Q75 160 120 240Z" fill="#071b24"/>
-        <circle cx="30" cy="34" r="7" fill="#ff3b30"/>
-        <rect x="44" y="28" width="46" height="12" rx="6" fill="#f3ece1" opacity=".85"/>
-        <rect x="26" y="222" width="98" height="8" rx="4" fill="#f3ece1" opacity=".7"/>
-      </g>
-      <text x="24" y="44" fill="#f3ece1" font-family="Archivo, sans-serif" font-weight="800" font-size="22">Shot in Dubai</text>
-      <text x="24" y="70" fill="#f3ece1" opacity=".8" font-family="Inter, sans-serif" font-size="15">Daily content, built to sell</text>
-    </svg>
+  <div class="art">
+    <img src="rich.jpg" width="1200" height="1200" alt="Identity Rich coach smiling in a black shirt and tan cap" fetchpriority="high">
   </div>
 </div></header>
 
